@@ -8,5 +8,5 @@ This will download and install .Net up to version 4.5.
 Occasionally, You will get "This program has crashed" type dialogs, Ignore them(But dont close them until after the current installer has finished) and continue the install as usual.  
 The script will prompt you to download and copy several installers. It opens the browser and the correct folder automatically so no thought is needed.    
 After you have done all this, You can run Kode by entering the following into the terminal(After navigating to the folder with 'Kode.exe' in it):    
-`env WINEPREFIX=$HOME/.wine32 wine KoDE.exe`  
+`env WINEPREFIX=$HOME/.wine32 wine Kode.exe`  
 A launch script will be included in the next public release.  
