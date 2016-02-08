@@ -11,3 +11,4 @@ Changed undo/redo behaviour: Buffer now 10char long with (hopefully) u/limited a
 Added report bug and kOS docu to help  
 Fixed nullreferenceexception when adding tab when tabcontrol index == 0;  
 Find the easter egg ;)  
+Added graphical toolbar
