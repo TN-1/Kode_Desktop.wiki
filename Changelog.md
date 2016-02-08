@@ -9,5 +9,5 @@ Tabs
 Fixed issue #1 through use of try-catch.  
 Changed undo/redo behaviour: Buffer now 10char long with (hopefully) u/limited actions  
 Added report bug and kOS docu to help  
-Fixed nullreferenceexception when adding tab when tabcontrol index == 0;
+Fixed nullreferenceexception when adding tab when tabcontrol index == 0;  
 Find the easter egg ;)  
