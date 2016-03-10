@@ -3,8 +3,8 @@ KSProj is the Kode Project Metadata file akin to .suo and .vsproj of Visual Stud
 Basic layout is as follows:  
   
     <ksproj>
-      <projname> //In practice, This will be the name of the project
         <metadata>
+          <projname></projname> //Project Name
           <formatversion></formatversion> //The version of this definition the file conforms too
           <kodeversion></kodeversion> //The version of Kode used to generate the file
           <minimumversion></minimumversion> //The minimum version of Kode that can parse this definition
