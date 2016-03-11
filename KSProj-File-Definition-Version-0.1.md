@@ -5,6 +5,7 @@ Basic layout is as follows:
     <ksproj>
         <metadata>
           <projname></projname> //Project Name
+          <rootdir></rootdir> //Location of this file and the root dir of the project
           <formatversion></formatversion> //The version of this definition the file conforms too
           <kodeversion></kodeversion> //The version of Kode used to generate the file
           <minimumversion></minimumversion> //The minimum version of Kode that can parse this definition
