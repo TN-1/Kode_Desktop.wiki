@@ -18,7 +18,6 @@ Basic layout is as follows:
           <tab>
             <index></index> //Tab index
             <title></title> //Tab title
-            <text></text> //Tab text
             <file_name></file_name> //Tab file_name[i]
           </tab>
         </tabs>
