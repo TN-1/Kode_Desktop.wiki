@@ -24,6 +24,5 @@ Basic layout is as follows:
         <libraries>
           <lib></lib> //List of libraries included in this project(For error checking)
         </libraries>
-      </projname>
     </ksproj>  
   
