@@ -14,6 +14,7 @@ New Features:
 - [ ] Script Checker(Rudimentary debugger)
 - [ ] Appearance Options(FINALLY)
 - [ ] In addition to previous point, Maybe theming
+- [ ] Also in addition, Fixed width font available  
   
 Enhancements:  
 - [ ] New Logo
