@@ -1,16 +1,23 @@
-Its not what you think.... This isnt a changelog, Just a place for me to keep track of the changes of the current version as I work :)  
+Current Indev Release: 0.6  
+Will the be a beta? Most Likely  
   
-Project mode added  
-Support for libraries  
-Add support for opening files via explorer  
-Added autoindenting  
-Added changeable tab sizing  
-Added keyboard shortcuts  
-Added a code minimiser  
-Removed now defunct "Export to KSP" button  
-Kode now checks for unsaved changes on exit  
-Fixes bug where Kode crashes when you open with no tabs  
-Fixes bug where Kode crashes if you dont select a folder on first start  
-Fixes bug where Kode will treat recovered tabs as new ones on setting change restart  
-All chnages to file will now trigger an *, not just additions  
-Tab close X behaviour tweaked  
+Bug fixes:  
+- [ ] Case Sensitive Autocomplete
+- [ ] Installer File Extensions
+- [ ] Cancelling open causes Save As to trigger
+- [ ] Dropdown menu contrast in Dark Mode
+- [ ] Tab Setting doesnt do diddly squat
+- [ ] Tab close X is a buggy POS
+- [ ] Switching from proj mode to editor requires manual restart  
+  
+New Features:
+- [ ] Script Checker(Rudimentary debugger)
+- [ ] Appearance Options(FINALLY)
+- [ ] In addition to previous point, Maybe theming
+  
+Enhancements:  
+- [ ] New Logo
+- [ ] Splash and Landing Screens
+- [ ] Expand context menu of Treeview
+- [ ] Dynamic UI
+- [ ] Factory Settings Reset button  
